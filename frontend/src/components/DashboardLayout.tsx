@@ -101,6 +101,9 @@ export function DashboardLayout({ children }: { children: React.ReactNode }) {
             )}
             {dark ? "Light mode" : "Dark mode"}
           </button>
+          <p className="text-xs text-slate-500 dark:text-slate-400 px-3 pt-2">
+            By <a href="https://sulagnasasmal.com/" className="underline hover:text-slate-900 dark:hover:text-white">Sulagna Sasmal</a>
+          </p>
         </div>
       </aside>
 
