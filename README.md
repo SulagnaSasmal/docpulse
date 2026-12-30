@@ -88,7 +88,7 @@ Ticket deflection tracking, documentation ROI estimate
 | Database | SQLite (dev) / PostgreSQL (prod) |
 | Dashboard | Next.js 14 + Tailwind + Recharts |
 | Freshness | GitHub API integration |
-| Charts | Recharts + D3.js |
+| Charts | Recharts |
 
 ## Project Structure
 
